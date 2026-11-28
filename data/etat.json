@@ -16,7 +16,7 @@
   "coin-des-barons": {
    "init": true,
    "message": null,
-   "nb_offres": 20,
+   "nb_offres": 19,
    "ok": true,
    "panne_depuis": null
   },
@@ -634,7 +634,7 @@
    "cle": "30-ans:coffret",
    "code": null,
    "compare": 51.89,
-   "dispo": "stock",
+   "dispo": "retiree",
    "groupe": false,
    "id": "coin-des-barons:193910",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2026/08/30e-anniversaire-coffret-nymphali-ex-pokemon-fr-6a4e823151e96-1.webp",
@@ -7923,5 +7923,5 @@
    "vu": "2026-11-28"
   }
  },
- "sauvegarde": "2026-11-28T20:27:42.637923+00:00"
+ "sauvegarde": "2026-11-28T21:17:30.956832+00:00"
 }
