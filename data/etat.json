@@ -16,7 +16,7 @@
   "coin-des-barons": {
    "init": true,
    "message": null,
-   "nb_offres": 18,
+   "nb_offres": 17,
    "ok": true,
    "panne_depuis": null
   },
@@ -1169,7 +1169,7 @@
    "vu": "2026-11-29"
   },
   "coin-des-barons:79887": {
-   "alertable": true,
+   "alertable": false,
    "base": null,
    "boutique": "coin-des-barons",
    "boutique_nom": "Le Coin des Barons",
@@ -1177,7 +1177,7 @@
    "code": null,
    "compare": 12.99,
    "derniere_alerte": "2026-11-16T09:25:16.796304+00:00",
-   "dispo": "stock",
+   "dispo": "retiree",
    "groupe": true,
    "id": "coin-des-barons:79887",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2025/03/Pokemon-Booster-Blister-Etincelles-Deferlantes-EV08-en-francais.jpg",
@@ -7923,5 +7923,5 @@
    "vu": "2026-11-29"
   }
  },
- "sauvegarde": "2026-11-29T14:55:23.502899+00:00"
+ "sauvegarde": "2026-11-29T15:35:51.486197+00:00"
 }
