@@ -370,7 +370,7 @@
    "alertable": true,
    "base": 17.99,
    "boutique": "chocobonplan",
-   "boutique_nom": "E.Leclerc",
+   "boutique_nom": "Amazon",
    "cle": "regne-delta:tripack",
    "code": "ME06",
    "compare": 17.9,
@@ -393,7 +393,7 @@
    "titre": "Tripack Otaria ME06 Règne Delta",
    "total": 17.9,
    "type": "tripack",
-   "url": "https://chocobp.com/ujexlt",
+   "url": "https://chocobp.com/nev75m",
    "vu": "2026-11-30"
   },
   "chocobonplan:318507": {
@@ -7923,5 +7923,5 @@
    "vu": "2026-11-30"
   }
  },
- "sauvegarde": "2026-11-30T06:39:57.563112+00:00"
+ "sauvegarde": "2026-11-30T08:21:15.534232+00:00"
 }
