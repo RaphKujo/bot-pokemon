@@ -1407,14 +1407,14 @@
    "vu": "2026-11-30"
   },
   "kairyu:42528037830915": {
-   "alertable": true,
+   "alertable": false,
    "base": null,
    "boutique": "kairyu",
    "boutique_nom": "Kairyu",
    "cle": "anciennes:display:poing de fusion",
    "code": null,
    "compare": 756.8,
-   "dispo": "stock",
+   "dispo": "rupture",
    "groupe": true,
    "id": "kairyu:42528037830915",
    "image": "https://cdn.shopify.com/s/files/1/0589/6126/4811/products/3.png?v=1655279182",
@@ -2057,7 +2057,7 @@
    "vu": "2026-11-30"
   },
   "kairyu:48579309699407": {
-   "alertable": true,
+   "alertable": false,
    "base": null,
    "boutique": "kairyu",
    "boutique_nom": "Kairyu",
@@ -2065,7 +2065,7 @@
    "code": null,
    "compare": 266.8,
    "derniere_alerte": "2026-11-08T11:00:43.657581+00:00",
-   "dispo": "stock",
+   "dispo": "rupture",
    "groupe": true,
    "id": "kairyu:48579309699407",
    "image": "https://cdn.shopify.com/s/files/1/0589/6126/4811/files/DISPLAYEV06.png?v=1711710670",
@@ -7923,5 +7923,5 @@
    "vu": "2026-11-30"
   }
  },
- "sauvegarde": "2026-11-30T17:38:26.629459+00:00"
+ "sauvegarde": "2026-11-30T19:44:44.437893+00:00"
 }
