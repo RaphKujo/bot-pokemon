@@ -29,7 +29,7 @@
   "kairyu": {
    "init": true,
    "message": null,
-   "nb_offres": 46,
+   "nb_offres": 44,
    "ok": true,
    "panne_depuis": null
   },
@@ -1414,7 +1414,7 @@
    "cle": "anciennes:display:poing de fusion",
    "code": null,
    "compare": 756.8,
-   "dispo": "rupture",
+   "dispo": "retiree",
    "groupe": true,
    "id": "kairyu:42528037830915",
    "image": "https://cdn.shopify.com/s/files/1/0589/6126/4811/products/3.png?v=1655279182",
@@ -2065,7 +2065,7 @@
    "code": null,
    "compare": 266.8,
    "derniere_alerte": "2026-11-08T11:00:43.657581+00:00",
-   "dispo": "rupture",
+   "dispo": "retiree",
    "groupe": true,
    "id": "kairyu:48579309699407",
    "image": "https://cdn.shopify.com/s/files/1/0589/6126/4811/files/DISPLAYEV06.png?v=1711710670",
@@ -7923,5 +7923,5 @@
    "vu": "2026-11-30"
   }
  },
- "sauvegarde": "2026-11-30T21:23:38.904464+00:00"
+ "sauvegarde": "2026-11-30T22:30:34.547605+00:00"
 }
