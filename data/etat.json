@@ -16,7 +16,7 @@
   "coin-des-barons": {
    "init": true,
    "message": null,
-   "nb_offres": 16,
+   "nb_offres": 18,
    "ok": true,
    "panne_depuis": null
   },
@@ -605,8 +605,8 @@
    "boutique_nom": "Le Coin des Barons",
    "cle": "30-ans:coffret",
    "code": null,
-   "compare": 51.89,
-   "dispo": "retiree",
+   "compare": 56.89,
+   "dispo": "stock",
    "groupe": false,
    "id": "coin-des-barons:193904",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2026/08/30e-anniversaire-coffret-amphinobi-ex-pokemon-fr-6a4e7f1357552-1.webp",
@@ -615,16 +615,16 @@
    "port": 6.9,
    "port_inconnu": false,
    "priorite": "normale",
-   "prix": 44.99,
+   "prix": 49.99,
    "prix_min": 44.99,
    "seuil": 28.74,
    "suivi_id": "30-ans",
    "suivi_nom": "30ᵉ Anniversaire",
    "titre": "Pokémon – Coffret – Amphinobi ex – 30e Anniversaire – en français",
-   "total": 51.89,
+   "total": 56.89,
    "type": "coffret",
    "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-coffret-amphinobi-ex-30e-anniversaire-en-francais/",
-   "vu": "2026-11-29"
+   "vu": "2026-12-01"
   },
   "coin-des-barons:193910": {
    "alertable": false,
@@ -633,8 +633,8 @@
    "boutique_nom": "Le Coin des Barons",
    "cle": "30-ans:coffret",
    "code": null,
-   "compare": 51.89,
-   "dispo": "retiree",
+   "compare": 56.89,
+   "dispo": "stock",
    "groupe": false,
    "id": "coin-des-barons:193910",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2026/08/30e-anniversaire-coffret-nymphali-ex-pokemon-fr-6a4e823151e96-1.webp",
@@ -643,16 +643,16 @@
    "port": 6.9,
    "port_inconnu": false,
    "priorite": "normale",
-   "prix": 44.99,
+   "prix": 49.99,
    "prix_min": 44.99,
    "seuil": 28.74,
    "suivi_id": "30-ans",
    "suivi_nom": "30ᵉ Anniversaire",
    "titre": "Pokémon – Coffret – Nymphali ex – 30e Anniversaire – en français",
-   "total": 51.89,
+   "total": 56.89,
    "type": "coffret",
    "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-coffret-nymphali-ex-30e-anniversaire-en-francais/",
-   "vu": "2026-11-28"
+   "vu": "2026-12-01"
   },
   "coin-des-barons:202612": {
    "alertable": false,
@@ -7923,5 +7923,5 @@
    "vu": "2026-12-01"
   }
  },
- "sauvegarde": "2026-12-01T17:36:45.435716+00:00"
+ "sauvegarde": "2026-12-01T19:28:16.090923+00:00"
 }
