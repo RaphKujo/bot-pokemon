@@ -16,7 +16,7 @@
   "coin-des-barons": {
    "init": true,
    "message": null,
-   "nb_offres": 18,
+   "nb_offres": 17,
    "ok": true,
    "panne_depuis": null
   },
@@ -911,7 +911,7 @@
    "vu": "2026-11-19"
   },
   "coin-des-barons:218257": {
-   "alertable": true,
+   "alertable": false,
    "base": null,
    "boutique": "coin-des-barons",
    "boutique_nom": "Le Coin des Barons",
@@ -919,7 +919,7 @@
    "code": null,
    "compare": 136.89,
    "derniere_alerte": "2026-11-26T19:32:32.969297+00:00",
-   "dispo": "stock",
+   "dispo": "retiree",
    "groupe": true,
    "id": "coin-des-barons:218257",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2026/11/pokemon-demi-display-aventures-ensemble-ev09-boite-de-18-boosters-en-francais.png",
@@ -7923,5 +7923,5 @@
    "vu": "2026-12-01"
   }
  },
- "sauvegarde": "2026-12-01T00:31:26.353454+00:00"
+ "sauvegarde": "2026-12-01T02:39:34.510970+00:00"
 }
