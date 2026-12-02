@@ -16,7 +16,7 @@
   "coin-des-barons": {
    "init": true,
    "message": null,
-   "nb_offres": 19,
+   "nb_offres": 20,
    "ok": true,
    "panne_depuis": null
   },
@@ -911,15 +911,15 @@
    "vu": "2026-11-19"
   },
   "coin-des-barons:218257": {
-   "alertable": false,
+   "alertable": true,
    "base": null,
    "boutique": "coin-des-barons",
    "boutique_nom": "Le Coin des Barons",
    "cle": "anciennes:demi-display:aventures ensemble",
    "code": null,
    "compare": 136.89,
-   "derniere_alerte": "2026-11-26T19:32:32.969297+00:00",
-   "dispo": "retiree",
+   "derniere_alerte": "2026-12-02T14:30:45.412566+00:00",
+   "dispo": "stock",
    "groupe": true,
    "id": "coin-des-barons:218257",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2026/11/pokemon-demi-display-aventures-ensemble-ev09-boite-de-18-boosters-en-francais.png",
@@ -938,7 +938,7 @@
    "total": 136.89,
    "type": "demi-display",
    "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/pokemon-demi-display-aventures-ensemble-ev09-boite-de-18-boosters-en-francais/",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   "coin-des-barons:224008": {
    "alertable": false,
@@ -7923,5 +7923,5 @@
    "vu": "2026-12-02"
   }
  },
- "sauvegarde": "2026-12-02T12:13:26.701320+00:00"
+ "sauvegarde": "2026-12-02T14:30:45.412566+00:00"
 }
