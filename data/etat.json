@@ -2395,14 +2395,14 @@
    "vu": "2026-12-02"
   },
   "kairyu:56219151597903": {
-   "alertable": true,
+   "alertable": false,
    "base": null,
    "boutique": "kairyu",
    "boutique_nom": "Kairyu",
    "cle": "anciennes:coffret:la voie du maitre",
    "code": null,
    "compare": 96.8,
-   "dispo": "stock",
+   "dispo": "rupture",
    "groupe": true,
    "id": "kairyu:56219151597903",
    "image": "https://cdn.shopify.com/s/files/1/0589/6126/4811/files/Calque_661.png?v=1761391778",
@@ -7923,5 +7923,5 @@
    "vu": "2026-12-02"
   }
  },
- "sauvegarde": "2026-12-02T20:40:57.744654+00:00"
+ "sauvegarde": "2026-12-02T22:25:11.928189+00:00"
 }
