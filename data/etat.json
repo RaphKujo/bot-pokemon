@@ -16,7 +16,7 @@
   "coin-des-barons": {
    "init": true,
    "message": null,
-   "nb_offres": 18,
+   "nb_offres": 19,
    "ok": true,
    "panne_depuis": null
   },
@@ -1169,15 +1169,15 @@
    "vu": "2026-12-02"
   },
   "coin-des-barons:79887": {
-   "alertable": false,
+   "alertable": true,
    "base": null,
    "boutique": "coin-des-barons",
    "boutique_nom": "Le Coin des Barons",
    "cle": "anciennes:booster:etincelles deferlantes",
    "code": null,
    "compare": 12.99,
-   "derniere_alerte": "2026-11-16T09:25:16.796304+00:00",
-   "dispo": "retiree",
+   "derniere_alerte": "2026-12-02T10:03:08.645936+00:00",
+   "dispo": "stock",
    "groupe": true,
    "id": "coin-des-barons:79887",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2025/03/Pokemon-Booster-Blister-Etincelles-Deferlantes-EV08-en-francais.jpg",
@@ -1196,7 +1196,7 @@
    "total": 19.89,
    "type": "booster",
    "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-booster-blister-etincelles-deferlantes-ev08-en-francais-aleatoire/",
-   "vu": "2026-11-29"
+   "vu": "2026-12-02"
   },
   "coin-des-barons:81853": {
    "alertable": false,
@@ -7923,5 +7923,5 @@
    "vu": "2026-12-02"
   }
  },
- "sauvegarde": "2026-12-02T07:30:28.122787+00:00"
+ "sauvegarde": "2026-12-02T10:03:08.645936+00:00"
 }
