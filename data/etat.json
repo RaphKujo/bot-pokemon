@@ -16,7 +16,7 @@
   "coin-des-barons": {
    "init": true,
    "message": null,
-   "nb_offres": 20,
+   "nb_offres": 21,
    "ok": true,
    "panne_depuis": null
   },
@@ -492,7 +492,7 @@
    "cle": "30-ans:coffret",
    "code": null,
    "compare": 41.89,
-   "dispo": "retiree",
+   "dispo": "stock",
    "groupe": false,
    "id": "coin-des-barons:132011",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2025/12/Pokemon-Coffret-30-Ans-Journee-2026-Pikachu-Pokemon-Day-en-Francais.jpg",
@@ -510,7 +510,7 @@
    "total": 41.89,
    "type": "coffret",
    "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-coffret-30-ans-journee-2026-pikachu-pokemon-day-en-francais/",
-   "vu": "2026-12-01"
+   "vu": "2026-12-02"
   },
   "coin-des-barons:167288": {
    "alertable": false,
@@ -7923,5 +7923,5 @@
    "vu": "2026-12-02"
   }
  },
- "sauvegarde": "2026-12-02T14:30:45.412566+00:00"
+ "sauvegarde": "2026-12-02T16:41:03.762458+00:00"
 }
