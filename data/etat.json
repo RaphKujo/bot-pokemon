@@ -16,7 +16,7 @@
   "coin-des-barons": {
    "init": true,
    "message": null,
-   "nb_offres": 20,
+   "nb_offres": 21,
    "ok": true,
    "panne_depuis": null
   },
@@ -1289,15 +1289,15 @@
    "vu": "2026-12-03"
   },
   "coin-des-barons:93734": {
-   "alertable": false,
+   "alertable": true,
    "base": null,
    "boutique": "coin-des-barons",
    "boutique_nom": "Le Coin des Barons",
    "cle": "mega-evolution:display",
    "code": "ME01",
    "compare": 306.89,
-   "derniere_alerte": "2026-11-18T14:22:22.663170+00:00",
-   "dispo": "retiree",
+   "derniere_alerte": "2026-12-03T12:35:58.715656+00:00",
+   "dispo": "stock",
    "groupe": false,
    "id": "coin-des-barons:93734",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2025/08/Pokemon-Display-Mega-Evolution-M1L-Boite-de-36-boosters-en-francais-1.jpg",
@@ -1316,7 +1316,7 @@
    "total": 306.89,
    "type": "display",
    "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/pokemon-display-mega-evolution-m1l-boite-de-36-boosters-en-francais/",
-   "vu": "2026-11-29"
+   "vu": "2026-12-03"
   },
   "coin-des-barons:93736": {
    "alertable": false,
@@ -7923,5 +7923,5 @@
    "vu": "2026-12-03"
   }
  },
- "sauvegarde": "2026-12-03T10:15:31.450349+00:00"
+ "sauvegarde": "2026-12-03T12:35:58.715656+00:00"
 }
