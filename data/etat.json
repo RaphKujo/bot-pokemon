@@ -1915,7 +1915,7 @@
    "vu": "2026-12-03"
   },
   "kairyu:46759667106127": {
-   "alertable": true,
+   "alertable": false,
    "base": null,
    "boutique": "kairyu",
    "boutique_nom": "Kairyu",
@@ -1923,7 +1923,7 @@
    "code": null,
    "compare": 236.8,
    "derniere_alerte": "2026-11-11T12:25:30.465331+00:00",
-   "dispo": "stock",
+   "dispo": "rupture",
    "groupe": true,
    "id": "kairyu:46759667106127",
    "image": "https://cdn.shopify.com/s/files/1/0589/6126/4811/files/060623-3.png?v=1686081981",
@@ -7923,5 +7923,5 @@
    "vu": "2026-12-03"
   }
  },
- "sauvegarde": "2026-12-03T18:54:46.071140+00:00"
+ "sauvegarde": "2026-12-03T20:56:14.236231+00:00"
 }
