@@ -9,7 +9,7 @@
   "chocobonplan": {
    "init": true,
    "message": null,
-   "nb_offres": 9,
+   "nb_offres": 10,
    "ok": true,
    "panne_depuis": null
   },
@@ -105,6 +105,36 @@
    "type": "booster",
    "url": "https://chocobp.com/7t3nak",
    "vu": "2026-11-12"
+  },
+  "chocobonplan:292840": {
+   "alertable": true,
+   "base": 24.99,
+   "boutique": "chocobonplan",
+   "boutique_nom": "Amazon",
+   "cle": "30-ans:coffret",
+   "code": null,
+   "compare": 19.99,
+   "derniere_alerte": "2026-12-04T02:46:02.897349+00:00",
+   "dispo": "stock",
+   "groupe": false,
+   "id": "chocobonplan:292840",
+   "image": "https://cdn.chocobonplan.com/medias/102777/coffret-journee-pokemon-30-ans-2026-visuel-produit.png",
+   "mode": "prix",
+   "note": "Repéré par ChocoBonPlan. Vérifie le prix et le stock sur le site du vendeur.",
+   "port": 0.0,
+   "port_inconnu": true,
+   "priorite": "normale",
+   "prix": 19.99,
+   "prix_alerte": 19.99,
+   "prix_min": 19.99,
+   "seuil": 28.74,
+   "suivi_id": "30-ans",
+   "suivi_nom": "30ᵉ Anniversaire",
+   "titre": "Coffret Journée Pokémon 30 Ans 2026",
+   "total": 19.99,
+   "type": "coffret",
+   "url": "https://chocobp.com/uczsp1",
+   "vu": "2026-12-04"
   },
   "chocobonplan:315683": {
    "alertable": true,
@@ -7923,5 +7953,5 @@
    "vu": "2026-12-04"
   }
  },
- "sauvegarde": "2026-12-04T00:21:30.961741+00:00"
+ "sauvegarde": "2026-12-04T02:46:02.897349+00:00"
 }
