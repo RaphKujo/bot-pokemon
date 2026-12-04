@@ -16,7 +16,7 @@
   "coin-des-barons": {
    "init": true,
    "message": null,
-   "nb_offres": 19,
+   "nb_offres": 18,
    "ok": true,
    "panne_depuis": null
   },
@@ -864,7 +864,7 @@
    "cle": "30-ans:coffret",
    "code": null,
    "compare": 106.89,
-   "dispo": "stock",
+   "dispo": "retiree",
    "groupe": false,
    "id": "coin-des-barons:202623",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2026/09/Pokemon-Coffret-30e-Anniversaire-Collection-Premium-Metamorph-en-francais-1-1.png",
@@ -3041,14 +3041,15 @@
    "vu": "2026-12-04"
   },
   "kairyu:58384057139535": {
-   "alertable": false,
+   "alertable": true,
    "base": null,
    "boutique": "kairyu",
    "boutique_nom": "Kairyu",
    "cle": "anciennes:demi-display:aventures ensemble",
    "code": null,
-   "compare": 136.8,
-   "dispo": "rupture",
+   "compare": 126.8,
+   "derniere_alerte": "2026-12-04T15:28:10.047598+00:00",
+   "dispo": "stock",
    "groupe": true,
    "id": "kairyu:58384057139535",
    "image": "https://cdn.shopify.com/s/files/1/0589/6126/4811/files/060325.png?v=1741342521",
@@ -3057,13 +3058,14 @@
    "port": 6.9,
    "port_inconnu": false,
    "priorite": "normale",
-   "prix": 129.9,
-   "prix_min": null,
+   "prix": 119.9,
+   "prix_alerte": 119.9,
+   "prix_min": 119.9,
    "seuil": null,
    "suivi_id": "anciennes",
    "suivi_nom": "Anciennes séries",
    "titre": "[SCELLE] Display EV09 - Aventures Ensemble [FR] (Demi display)",
-   "total": 136.8,
+   "total": 126.8,
    "type": "demi-display",
    "url": "https://kairyu.fr/products/scelle-display-ev09-aventures-ensemble-fr?variant=58384057139535",
    "vu": "2026-12-04"
@@ -7953,5 +7955,5 @@
    "vu": "2026-12-04"
   }
  },
- "sauvegarde": "2026-12-04T14:18:32.278748+00:00"
+ "sauvegarde": "2026-12-04T15:28:10.047598+00:00"
 }
