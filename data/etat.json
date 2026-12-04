@@ -29,7 +29,7 @@
   "kairyu": {
    "init": true,
    "message": null,
-   "nb_offres": 43,
+   "nb_offres": 42,
    "ok": true,
    "panne_depuis": null
   },
@@ -259,7 +259,7 @@
    "boutique_nom": "Amazon",
    "cle": "30-ans:coffret",
    "code": null,
-   "compare": 49.89,
+   "compare": 47.99,
    "dispo": "stock",
    "groupe": false,
    "id": "chocobonplan:315716",
@@ -269,13 +269,13 @@
    "port": 0.0,
    "port_inconnu": true,
    "priorite": "normale",
-   "prix": 49.89,
-   "prix_min": 49.89,
+   "prix": 47.99,
+   "prix_min": 47.99,
    "seuil": 28.74,
    "suivi_id": "30-ans",
    "suivi_nom": "30ᵉ Anniversaire",
    "titre": "Collection Premium Pokémon 30th Celebration Métamorph",
-   "total": 49.89,
+   "total": 47.99,
    "type": "coffret",
    "url": "https://chocobp.com/bzaykt",
    "vu": "2026-12-04"
@@ -1953,7 +1953,7 @@
    "code": null,
    "compare": 236.8,
    "derniere_alerte": "2026-11-11T12:25:30.465331+00:00",
-   "dispo": "rupture",
+   "dispo": "retiree",
    "groupe": true,
    "id": "kairyu:46759667106127",
    "image": "https://cdn.shopify.com/s/files/1/0589/6126/4811/files/060623-3.png?v=1686081981",
@@ -7953,5 +7953,5 @@
    "vu": "2026-12-04"
   }
  },
- "sauvegarde": "2026-12-04T09:57:52.073977+00:00"
+ "sauvegarde": "2026-12-04T10:54:29.324302+00:00"
 }
