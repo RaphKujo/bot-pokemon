@@ -29,7 +29,7 @@
   "kairyu": {
    "init": true,
    "message": null,
-   "nb_offres": 42,
+   "nb_offres": 41,
    "ok": true,
    "panne_depuis": null
   },
@@ -3190,7 +3190,7 @@
    "cle": "destinees-de-paldea:bundle",
    "code": "EV04.5",
    "compare": 76.8,
-   "dispo": "rupture",
+   "dispo": "retiree",
    "groupe": false,
    "id": "kairyu:58904166859087",
    "image": "https://cdn.shopify.com/s/files/1/0589/6126/4811/files/display-bundle-ev4-5-destinees-de-paldea.png?v=1790600880",
@@ -7955,5 +7955,5 @@
    "vu": "2026-12-05"
   }
  },
- "sauvegarde": "2026-12-05T11:30:17.411175+00:00"
+ "sauvegarde": "2026-12-05T12:27:27.544215+00:00"
 }
