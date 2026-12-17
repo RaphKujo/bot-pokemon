@@ -16,7 +16,7 @@
   "coin-des-barons": {
    "init": true,
    "message": null,
-   "nb_offres": 19,
+   "nb_offres": 20,
    "ok": true,
    "panne_depuis": null
   },
@@ -836,7 +836,7 @@
    "cle": "regne-delta:etb",
    "code": "ME06",
    "compare": 106.89,
-   "dispo": "retiree",
+   "dispo": "stock",
    "groupe": false,
    "id": "coin-des-barons:202618",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2026/09/Pokemon-ETB-Regne-Delta-ME06-Coffret-Dresseur-dElite-en-francais.png",
@@ -854,7 +854,7 @@
    "total": 106.89,
    "type": "etb",
    "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffret-dresseur-delite/pokemon-etb-regne-delta-me06-coffret-dresseur-delite-en-francais/",
-   "vu": "2026-12-16"
+   "vu": "2026-12-17"
   },
   "coin-des-barons:202619": {
    "alertable": false,
@@ -8229,5 +8229,5 @@
    "vu": "2026-12-17"
   }
  },
- "sauvegarde": "2026-12-17T12:15:25.456357+00:00"
+ "sauvegarde": "2026-12-17T17:56:56.617352+00:00"
 }
