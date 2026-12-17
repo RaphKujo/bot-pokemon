@@ -9,14 +9,14 @@
   "chocobonplan": {
    "init": true,
    "message": null,
-   "nb_offres": 6,
+   "nb_offres": 5,
    "ok": true,
    "panne_depuis": null
   },
   "coin-des-barons": {
    "init": true,
    "message": null,
-   "nb_offres": 18,
+   "nb_offres": 19,
    "ok": true,
    "panne_depuis": null
   },
@@ -29,7 +29,7 @@
   "kairyu": {
    "init": true,
    "message": null,
-   "nb_offres": 34,
+   "nb_offres": 32,
    "ok": true,
    "panne_depuis": null
   },
@@ -1056,6 +1056,36 @@
    "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/booster-pokemon/pokemon-booster-blister-regne-delta-me06-en-francais/",
    "vu": "2026-12-17"
   },
+  "coin-des-barons:239378": {
+   "alertable": true,
+   "base": null,
+   "boutique": "coin-des-barons",
+   "boutique_nom": "Le Coin des Barons",
+   "cle": "anciennes:bundle:etincelles deferlantes",
+   "code": null,
+   "compare": 76.89,
+   "derniere_alerte": "2026-12-17T12:15:25.456357+00:00",
+   "dispo": "stock",
+   "groupe": true,
+   "id": "coin-des-barons:239378",
+   "image": "https://lecoindesbarons.com/wp-content/uploads/2026/12/PokeCC81mon-Bundle-ECC81tincelles-DeCC81ferlantes-EV08-6-Boosters-en-francCCA7ais.jpg",
+   "mode": "stock",
+   "note": null,
+   "port": 6.9,
+   "port_inconnu": false,
+   "priorite": "normale",
+   "prix": 69.99,
+   "prix_alerte": 69.99,
+   "prix_min": 69.99,
+   "seuil": null,
+   "suivi_id": "anciennes",
+   "suivi_nom": "Anciennes séries",
+   "titre": "Pokémon – Bundle – Étincelles Déferlantes – EV08 – 6 Boosters – en français",
+   "total": 76.89,
+   "type": "bundle",
+   "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/bundle-pokemon/pokemon-bundle-etincelles-deferlantes-ev08-6-boosters-en-francais/",
+   "vu": "2026-12-17"
+  },
   "coin-des-barons:28068": {
    "alertable": true,
    "base": null,
@@ -1988,7 +2018,7 @@
    "cle": "anciennes:etb:ecarlate et violet",
    "code": null,
    "compare": 206.8,
-   "dispo": "rupture",
+   "dispo": "retiree",
    "groupe": true,
    "id": "kairyu:43786199597315",
    "image": "https://cdn.shopify.com/s/files/1/0589/6126/4811/products/020323-3.png?v=1677854797",
@@ -2017,7 +2047,7 @@
    "code": null,
    "compare": 166.8,
    "derniere_alerte": "2026-12-09T05:02:02.463487+00:00",
-   "dispo": "rupture",
+   "dispo": "retiree",
    "groupe": true,
    "id": "kairyu:43786199630083",
    "image": "https://cdn.shopify.com/s/files/1/0589/6126/4811/products/020323-3.png?v=1677854797",
@@ -8199,5 +8229,5 @@
    "vu": "2026-12-17"
   }
  },
- "sauvegarde": "2026-12-17T05:54:53.167638+00:00"
+ "sauvegarde": "2026-12-17T12:15:25.456357+00:00"
 }
