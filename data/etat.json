@@ -9,7 +9,7 @@
   "chocobonplan": {
    "init": true,
    "message": null,
-   "nb_offres": 5,
+   "nb_offres": 6,
    "ok": true,
    "panne_depuis": null
   },
@@ -77,6 +77,36 @@
    "type": "coffret",
    "url": "https://bit.ly/3UDtp4q",
    "vu": "2026-12-05"
+  },
+  "chocobonplan:259459": {
+   "alertable": true,
+   "base": null,
+   "boutique": "chocobonplan",
+   "boutique_nom": "Amazon",
+   "cle": "anciennes:etb:evolutions prismatiques",
+   "code": null,
+   "compare": 55.99,
+   "derniere_alerte": "2026-12-18T18:08:17.657931+00:00",
+   "dispo": "stock",
+   "groupe": true,
+   "id": "chocobonplan:259459",
+   "image": "https://cdn.chocobonplan.com/medias/79543/Coffret-Dresseur-dElite-EV8.5-Evolutions-Prismatiques-produit.png",
+   "mode": "stock",
+   "note": "Repéré par ChocoBonPlan. Vérifie le prix et le stock sur le site du vendeur.",
+   "port": 0.0,
+   "port_inconnu": true,
+   "priorite": "normale",
+   "prix": 55.99,
+   "prix_alerte": 55.99,
+   "prix_min": 55.99,
+   "seuil": null,
+   "suivi_id": "anciennes",
+   "suivi_nom": "Anciennes séries",
+   "titre": "Coffret Dresseur d'Elite EV 8.5 Evolutions Prismatiques",
+   "total": 55.99,
+   "type": "etb",
+   "url": "https://chocobp.com/kig7f6",
+   "vu": "2026-12-18"
   },
   "chocobonplan:279538": {
    "alertable": false,
@@ -5772,7 +5802,7 @@
    "cle": "30-ans:etb",
    "code": null,
    "compare": 159.9,
-   "dispo": "stock",
+   "dispo": "rupture",
    "groupe": false,
    "id": "lorenzone:54410550575446",
    "image": "https://cdn.shopify.com/s/files/1/0776/0848/5206/files/pokemon-etb-30-ans-30e-anniversaire-fr-coffret.webp?v=1797437461",
@@ -8229,5 +8259,5 @@
    "vu": "2026-12-18"
   }
  },
- "sauvegarde": "2026-12-18T13:12:36.682655+00:00"
+ "sauvegarde": "2026-12-18T18:08:17.657931+00:00"
 }
