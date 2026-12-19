@@ -9,7 +9,7 @@
   "chocobonplan": {
    "init": true,
    "message": null,
-   "nb_offres": 6,
+   "nb_offres": 5,
    "ok": true,
    "panne_depuis": null
   },
@@ -8259,5 +8259,5 @@
    "vu": "2026-12-19"
   }
  },
- "sauvegarde": "2026-12-19T11:48:05.979699+00:00"
+ "sauvegarde": "2026-12-19T16:04:27.283006+00:00"
 }
