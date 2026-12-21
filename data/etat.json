@@ -9,7 +9,7 @@
   "chocobonplan": {
    "init": true,
    "message": null,
-   "nb_offres": 5,
+   "nb_offres": 6,
    "ok": true,
    "panne_depuis": null
   },
@@ -77,6 +77,36 @@
    "type": "coffret",
    "url": "https://bit.ly/3UDtp4q",
    "vu": "2026-12-05"
+  },
+  "chocobonplan:246414": {
+   "alertable": true,
+   "base": null,
+   "boutique": "chocobonplan",
+   "boutique_nom": "Amazon",
+   "cle": "anciennes:bundle:mascarade crepusculaire",
+   "code": null,
+   "compare": 33.13,
+   "derniere_alerte": "2026-12-21T10:07:29.870656+00:00",
+   "dispo": "stock",
+   "groupe": true,
+   "id": "chocobonplan:246414",
+   "image": "https://cdn.chocobonplan.com/medias/72316/lot-6-boosters-mascarade-crépusculaire-visuel-produit.png",
+   "mode": "stock",
+   "note": "Repéré par ChocoBonPlan. Vérifie le prix et le stock sur le site du vendeur.",
+   "port": 0.0,
+   "port_inconnu": true,
+   "priorite": "normale",
+   "prix": 33.13,
+   "prix_alerte": 33.13,
+   "prix_min": 33.13,
+   "seuil": null,
+   "suivi_id": "anciennes",
+   "suivi_nom": "Anciennes séries",
+   "titre": "Lot de boosters Mascarade Crépusculaire",
+   "total": 33.13,
+   "type": "bundle",
+   "url": "https://chocobp.com/6iwo4y",
+   "vu": "2026-12-21"
   },
   "chocobonplan:259459": {
    "alertable": true,
@@ -8259,5 +8289,5 @@
    "vu": "2026-12-21"
   }
  },
- "sauvegarde": "2026-12-21T02:56:31.819153+00:00"
+ "sauvegarde": "2026-12-21T10:07:29.870656+00:00"
 }
