@@ -16,7 +16,7 @@
   "coin-des-barons": {
    "init": true,
    "message": null,
-   "nb_offres": 19,
+   "nb_offres": 20,
    "ok": true,
    "panne_depuis": null
   },
@@ -754,7 +754,7 @@
    "cle": "30-ans:coffret",
    "code": null,
    "compare": 56.89,
-   "dispo": "retiree",
+   "dispo": "stock",
    "groupe": false,
    "id": "coin-des-barons:193904",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2026/08/30e-anniversaire-coffret-amphinobi-ex-pokemon-fr-6a4e7f1357552-1.webp",
@@ -772,7 +772,7 @@
    "total": 56.89,
    "type": "coffret",
    "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffrets-pokemon/pokemon-coffret-amphinobi-ex-30e-anniversaire-en-francais/",
-   "vu": "2026-12-11"
+   "vu": "2026-12-22"
   },
   "coin-des-barons:193910": {
    "alertable": false,
@@ -8289,5 +8289,5 @@
    "vu": "2026-12-22"
   }
  },
- "sauvegarde": "2026-12-22T01:54:41.967448+00:00"
+ "sauvegarde": "2026-12-22T08:22:21.711817+00:00"
 }
