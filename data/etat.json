@@ -16,7 +16,7 @@
   "coin-des-barons": {
    "init": true,
    "message": null,
-   "nb_offres": 20,
+   "nb_offres": 19,
    "ok": true,
    "panne_depuis": null
   },
@@ -350,7 +350,7 @@
    "cle": "30-ans:coffret",
    "code": null,
    "compare": 47.99,
-   "dispo": "retiree",
+   "dispo": "stock",
    "groupe": false,
    "id": "chocobonplan:315716",
    "image": "https://cdn.chocobonplan.com/medias/128476/Collection-Premium-Pokémon-30th-Celebration-Métamorph-produit.png",
@@ -368,7 +368,7 @@
    "total": 47.99,
    "type": "coffret",
    "url": "https://chocobp.com/bzaykt",
-   "vu": "2026-12-09"
+   "vu": "2026-12-22"
   },
   "chocobonplan:315724": {
    "alertable": false,
@@ -1293,14 +1293,14 @@
    "vu": "2026-12-22"
   },
   "coin-des-barons:51171": {
-   "alertable": true,
+   "alertable": false,
    "base": null,
    "boutique": "coin-des-barons",
    "boutique_nom": "Le Coin des Barons",
    "cle": "anciennes:etb:mascarade crepusculaire",
    "code": null,
    "compare": 84.89,
-   "dispo": "stock",
+   "dispo": "retiree",
    "groupe": true,
    "id": "coin-des-barons:51171",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2024/03/EV06-1.jpg",
@@ -8289,5 +8289,5 @@
    "vu": "2026-12-22"
   }
  },
- "sauvegarde": "2026-12-22T08:22:21.711817+00:00"
+ "sauvegarde": "2026-12-22T15:59:16.585856+00:00"
 }
