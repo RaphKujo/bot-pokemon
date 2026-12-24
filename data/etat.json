@@ -16,7 +16,7 @@
   "coin-des-barons": {
    "init": true,
    "message": null,
-   "nb_offres": 18,
+   "nb_offres": 21,
    "ok": true,
    "panne_depuis": null
   },
@@ -1293,14 +1293,15 @@
    "vu": "2026-12-24"
   },
   "coin-des-barons:51171": {
-   "alertable": false,
+   "alertable": true,
    "base": null,
    "boutique": "coin-des-barons",
    "boutique_nom": "Le Coin des Barons",
    "cle": "anciennes:etb:mascarade crepusculaire",
    "code": null,
    "compare": 84.89,
-   "dispo": "retiree",
+   "derniere_alerte": "2026-12-24T14:45:53.259800+00:00",
+   "dispo": "stock",
    "groupe": true,
    "id": "coin-des-barons:51171",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2024/03/EV06-1.jpg",
@@ -1310,6 +1311,7 @@
    "port_inconnu": false,
    "priorite": "normale",
    "prix": 77.99,
+   "prix_alerte": 77.99,
    "prix_min": 74.99,
    "seuil": null,
    "suivi_id": "anciennes",
@@ -1318,7 +1320,7 @@
    "total": 84.89,
    "type": "etb",
    "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffret-dresseur-delite/pokemon-etb-ev06-mascarade-crepusculaire-coffret-dresseur-delite-fr/",
-   "vu": "2026-12-22"
+   "vu": "2026-12-24"
   },
   "coin-des-barons:59045": {
    "alertable": true,
@@ -1587,6 +1589,66 @@
    "type": "tripack",
    "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/tripack-pokemon/pokemon-tripack-akwakwak-mega-evolution-m1l-en-francais/",
    "vu": "2026-12-14"
+  },
+  "coin-des-barons:93746": {
+   "alertable": true,
+   "base": null,
+   "boutique": "coin-des-barons",
+   "boutique_nom": "Le Coin des Barons",
+   "cle": "mega-evolution:etb",
+   "code": "ME01",
+   "compare": 126.89,
+   "derniere_alerte": "2026-12-24T14:45:53.259800+00:00",
+   "dispo": "stock",
+   "groupe": false,
+   "id": "coin-des-barons:93746",
+   "image": "https://lecoindesbarons.com/wp-content/uploads/2025/08/Pokemon-Coffret-Dresseur-dElite-Mega-Gardevoir-M1L-en-francais-2.jpg",
+   "mode": "stock",
+   "note": null,
+   "port": 6.9,
+   "port_inconnu": false,
+   "priorite": "normale",
+   "prix": 119.99,
+   "prix_alerte": 119.99,
+   "prix_min": 119.99,
+   "seuil": null,
+   "suivi_id": "mega-evolution",
+   "suivi_nom": "Méga-Évolution",
+   "titre": "Pokémon – ETB – Méga-Évolution – Méga-Gardevoir – ME01 – en français",
+   "total": 126.89,
+   "type": "etb",
+   "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffret-dresseur-delite/pokemon-coffret-dresseur-delite-mega-gardevoir-m1l-etb-en-francais/",
+   "vu": "2026-12-24"
+  },
+  "coin-des-barons:93749": {
+   "alertable": true,
+   "base": null,
+   "boutique": "coin-des-barons",
+   "boutique_nom": "Le Coin des Barons",
+   "cle": "mega-evolution:etb",
+   "code": "ME01",
+   "compare": 126.89,
+   "derniere_alerte": "2026-12-24T14:45:53.259800+00:00",
+   "dispo": "stock",
+   "groupe": false,
+   "id": "coin-des-barons:93749",
+   "image": "https://lecoindesbarons.com/wp-content/uploads/2025/08/Pokemon-Coffret-Dresseur-dElite-Mega-Gardevoir-M1L-en-francais-1-1.jpg",
+   "mode": "stock",
+   "note": null,
+   "port": 6.9,
+   "port_inconnu": false,
+   "priorite": "normale",
+   "prix": 119.99,
+   "prix_alerte": 119.99,
+   "prix_min": 119.99,
+   "seuil": null,
+   "suivi_id": "mega-evolution",
+   "suivi_nom": "Méga-Évolution",
+   "titre": "Pokémon – ETB – Méga-Évolution – Méga-Lucario – ME01 – en français",
+   "total": 126.89,
+   "type": "etb",
+   "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffret-dresseur-delite/pokemon-coffret-dresseur-delite-mega-lucario-m1l-etb-en-francais/",
+   "vu": "2026-12-24"
   },
   "kairyu:42528029114627": {
    "alertable": false,
@@ -8289,5 +8351,5 @@
    "vu": "2026-12-24"
   }
  },
- "sauvegarde": "2026-12-24T07:00:24.973208+00:00"
+ "sauvegarde": "2026-12-24T14:45:53.259800+00:00"
 }
