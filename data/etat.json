@@ -16,7 +16,7 @@
   "coin-des-barons": {
    "init": true,
    "message": null,
-   "nb_offres": 20,
+   "nb_offres": 19,
    "ok": true,
    "panne_depuis": null
   },
@@ -1591,7 +1591,7 @@
    "vu": "2026-12-14"
   },
   "coin-des-barons:93746": {
-   "alertable": true,
+   "alertable": false,
    "base": null,
    "boutique": "coin-des-barons",
    "boutique_nom": "Le Coin des Barons",
@@ -1599,7 +1599,7 @@
    "code": "ME01",
    "compare": 126.89,
    "derniere_alerte": "2026-12-24T14:45:53.259800+00:00",
-   "dispo": "stock",
+   "dispo": "retiree",
    "groupe": false,
    "id": "coin-des-barons:93746",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2025/08/Pokemon-Coffret-Dresseur-dElite-Mega-Gardevoir-M1L-en-francais-2.jpg",
@@ -8351,5 +8351,5 @@
    "vu": "2026-12-26"
   }
  },
- "sauvegarde": "2026-12-26T20:24:35.401884+00:00"
+ "sauvegarde": "2026-12-26T23:52:09.549745+00:00"
 }
