@@ -8,10 +8,10 @@
   },
   "chocobonplan": {
    "init": true,
-   "message": "accès refusé (code 403)",
+   "message": null,
    "nb_offres": 6,
-   "ok": false,
-   "panne_depuis": "2026-12-26T03:24:28.669719+00:00"
+   "ok": true,
+   "panne_depuis": null
   },
   "coin-des-barons": {
    "init": true,
@@ -106,7 +106,7 @@
    "total": 33.13,
    "type": "bundle",
    "url": "https://chocobp.com/6iwo4y",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   "chocobonplan:259459": {
    "alertable": true,
@@ -136,7 +136,7 @@
    "total": 55.99,
    "type": "etb",
    "url": "https://chocobp.com/kig7f6",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   "chocobonplan:279538": {
    "alertable": false,
@@ -224,7 +224,7 @@
    "total": 5.99,
    "type": "booster",
    "url": "https://chocobp.com/gydfxa",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   "chocobonplan:315683": {
    "alertable": false,
@@ -368,7 +368,7 @@
    "total": 47.99,
    "type": "coffret",
    "url": "https://chocobp.com/bzaykt",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   "chocobonplan:315724": {
    "alertable": false,
@@ -378,7 +378,7 @@
    "cle": "30-ans:mini-tin",
    "code": null,
    "compare": 14.99,
-   "dispo": "stock",
+   "dispo": "retiree",
    "groupe": false,
    "id": "chocobonplan:315724",
    "image": "https://cdn.chocobonplan.com/medias/120724/mini-tin-30-ans-pokemon-visuel-produit_20260630161635.png",
@@ -482,7 +482,7 @@
    "total": 55.99,
    "type": "etb",
    "url": "https://chocobp.com/84vrus",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   "chocobonplan:318272": {
    "alertable": false,
@@ -572,7 +572,7 @@
    "total": 26.99,
    "type": "coffret",
    "url": "https://chocobp.com/begc6p",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   "chocobonplan:319033": {
    "alertable": false,
@@ -8351,5 +8351,5 @@
    "vu": "2026-12-26"
   }
  },
- "sauvegarde": "2026-12-26T03:24:28.669719+00:00"
+ "sauvegarde": "2026-12-26T10:26:57.741819+00:00"
 }
