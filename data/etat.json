@@ -3495,7 +3495,7 @@
    "vu": "2026-12-29"
   },
   "kairyu:58384065364303": {
-   "alertable": true,
+   "alertable": false,
    "base": null,
    "boutique": "kairyu",
    "boutique_nom": "Kairyu",
@@ -3503,7 +3503,7 @@
    "code": "ME01",
    "compare": 276.8,
    "derniere_alerte": "2026-12-29T17:30:08.288940+00:00",
-   "dispo": "stock",
+   "dispo": "rupture",
    "groupe": false,
    "id": "kairyu:58384065364303",
    "image": "https://cdn.shopify.com/s/files/1/0589/6126/4811/files/Calque_607.png?v=1755771582",
@@ -8353,5 +8353,5 @@
    "vu": "2026-12-29"
   }
  },
- "sauvegarde": "2026-12-29T17:30:08.288940+00:00"
+ "sauvegarde": "2026-12-29T22:48:46.541846+00:00"
 }
