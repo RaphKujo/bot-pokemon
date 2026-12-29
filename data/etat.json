@@ -29,7 +29,7 @@
   "kairyu": {
    "init": true,
    "message": null,
-   "nb_offres": 31,
+   "nb_offres": 34,
    "ok": true,
    "panne_depuis": null
   },
@@ -3437,7 +3437,7 @@
    "vu": "2026-12-29"
   },
   "kairyu:58384057139535": {
-   "alertable": true,
+   "alertable": false,
    "base": null,
    "boutique": "kairyu",
    "boutique_nom": "Kairyu",
@@ -3445,7 +3445,7 @@
    "code": null,
    "compare": 126.8,
    "derniere_alerte": "2026-12-04T15:28:10.047598+00:00",
-   "dispo": "stock",
+   "dispo": "rupture",
    "groupe": true,
    "id": "kairyu:58384057139535",
    "image": "https://cdn.shopify.com/s/files/1/0589/6126/4811/files/060325.png?v=1741342521",
@@ -3474,7 +3474,7 @@
    "cle": "mega-evolution:demi-display",
    "code": "ME01",
    "compare": 146.8,
-   "dispo": "retiree",
+   "dispo": "rupture",
    "groupe": false,
    "id": "kairyu:58384065331535",
    "image": "https://cdn.shopify.com/s/files/1/0589/6126/4811/files/Calque_607.png?v=1755771582",
@@ -3492,17 +3492,18 @@
    "total": 146.8,
    "type": "demi-display",
    "url": "https://kairyu.fr/products/scelle-display-me01-mega-evolution-fr?variant=58384065331535",
-   "vu": "2026-11-19"
+   "vu": "2026-12-29"
   },
   "kairyu:58384065364303": {
-   "alertable": false,
+   "alertable": true,
    "base": null,
    "boutique": "kairyu",
    "boutique_nom": "Kairyu",
    "cle": "mega-evolution:display",
    "code": "ME01",
    "compare": 276.8,
-   "dispo": "retiree",
+   "derniere_alerte": "2026-12-29T17:30:08.288940+00:00",
+   "dispo": "stock",
    "groupe": false,
    "id": "kairyu:58384065364303",
    "image": "https://cdn.shopify.com/s/files/1/0589/6126/4811/files/Calque_607.png?v=1755771582",
@@ -3512,6 +3513,7 @@
    "port_inconnu": false,
    "priorite": "normale",
    "prix": 269.9,
+   "prix_alerte": 269.9,
    "prix_min": 269.9,
    "seuil": null,
    "suivi_id": "mega-evolution",
@@ -3520,7 +3522,7 @@
    "total": 276.8,
    "type": "display",
    "url": "https://kairyu.fr/products/scelle-display-me01-mega-evolution-fr?variant=58384065364303",
-   "vu": "2026-11-19"
+   "vu": "2026-12-29"
   },
   "kairyu:58384065397071": {
    "alertable": false,
@@ -3530,7 +3532,7 @@
    "cle": "mega-evolution:display",
    "code": "ME01",
    "compare": 406.8,
-   "dispo": "retiree",
+   "dispo": "rupture",
    "groupe": false,
    "id": "kairyu:58384065397071",
    "image": "https://cdn.shopify.com/s/files/1/0589/6126/4811/files/Calque_607.png?v=1755771582",
@@ -3548,7 +3550,7 @@
    "total": 406.8,
    "type": "display",
    "url": "https://kairyu.fr/products/scelle-display-me01-mega-evolution-fr?variant=58384065397071",
-   "vu": "2026-11-19"
+   "vu": "2026-12-29"
   },
   "kairyu:58613295513935": {
    "alertable": false,
@@ -8351,5 +8353,5 @@
    "vu": "2026-12-29"
   }
  },
- "sauvegarde": "2026-12-29T09:34:11.098394+00:00"
+ "sauvegarde": "2026-12-29T17:30:08.288940+00:00"
 }
