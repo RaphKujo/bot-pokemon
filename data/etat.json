@@ -8,10 +8,10 @@
   },
   "chocobonplan": {
    "init": true,
-   "message": "accès refusé (code 403)",
+   "message": null,
    "nb_offres": 7,
-   "ok": false,
-   "panne_depuis": "2026-12-30T10:34:58.813172+00:00"
+   "ok": true,
+   "panne_depuis": null
   },
   "coin-des-barons": {
    "init": true,
@@ -29,7 +29,7 @@
   "kairyu": {
    "init": true,
    "message": null,
-   "nb_offres": 31,
+   "nb_offres": 32,
    "ok": true,
    "panne_depuis": null
   },
@@ -2565,14 +2565,15 @@
    "vu": "2026-12-30"
   },
   "kairyu:49810532106575": {
-   "alertable": false,
+   "alertable": true,
    "base": null,
    "boutique": "kairyu",
    "boutique_nom": "Kairyu",
    "cle": "anciennes:display:etincelles deferlantes",
    "code": null,
-   "compare": 286.8,
-   "dispo": "retiree",
+   "compare": 296.8,
+   "derniere_alerte": "2026-12-30T17:58:26.657497+00:00",
+   "dispo": "stock",
    "groupe": true,
    "id": "kairyu:49810532106575",
    "image": "https://cdn.shopify.com/s/files/1/0589/6126/4811/files/displayEV08.png?v=1728311561",
@@ -2581,16 +2582,17 @@
    "port": 6.9,
    "port_inconnu": false,
    "priorite": "normale",
-   "prix": 279.9,
+   "prix": 289.9,
+   "prix_alerte": 289.9,
    "prix_min": 279.9,
    "seuil": null,
    "suivi_id": "anciennes",
    "suivi_nom": "Anciennes séries",
    "titre": "[SCELLE] Display EV08 - Etincelles Déferlantes [FR]",
-   "total": 286.8,
+   "total": 296.8,
    "type": "display",
    "url": "https://kairyu.fr/products/precoscelle-display-ev08-etincelles-deferlantes-fr?variant=49810532106575",
-   "vu": "2026-11-28"
+   "vu": "2026-12-30"
   },
   "kairyu:54054467371343": {
    "alertable": false,
@@ -8353,5 +8355,5 @@
    "vu": "2026-12-30"
   }
  },
- "sauvegarde": "2026-12-30T10:34:58.813172+00:00"
+ "sauvegarde": "2026-12-30T17:58:26.657497+00:00"
 }
