@@ -9,7 +9,7 @@
   "chocobonplan": {
    "init": true,
    "message": null,
-   "nb_offres": 7,
+   "nb_offres": 8,
    "ok": true,
    "panne_depuis": null
   },
@@ -548,10 +548,10 @@
    "alertable": true,
    "base": 24.99,
    "boutique": "chocobonplan",
-   "boutique_nom": "Amazon",
+   "boutique_nom": "Carrefour",
    "cle": "30-ans:coffret",
    "code": null,
-   "compare": 26.99,
+   "compare": 27.99,
    "derniere_alerte": "2026-11-16T06:40:36.536253+00:00",
    "dispo": "stock",
    "groupe": false,
@@ -562,16 +562,16 @@
    "port": 0.0,
    "port_inconnu": true,
    "priorite": "normale",
-   "prix": 26.99,
+   "prix": 27.99,
    "prix_alerte": 26.99,
    "prix_min": 26.99,
    "seuil": 28.74,
    "suivi_id": "30-ans",
    "suivi_nom": "30ᵉ Anniversaire",
    "titre": "Coffret 30e Anniversaire Nymphali-ex Pokémon",
-   "total": 26.99,
+   "total": 27.99,
    "type": "coffret",
-   "url": "https://chocobp.com/begc6p",
+   "url": "https://bit.ly/4h70P6N",
    "vu": "2026-12-31"
   },
   "chocobonplan:319033": {
@@ -612,7 +612,7 @@
    "cle": "regne-delta:booster",
    "code": "ME06",
    "compare": 6.99,
-   "dispo": "retiree",
+   "dispo": "precommande",
    "groupe": false,
    "id": "chocobonplan:319144",
    "image": "https://cdn.chocobonplan.com/medias/133591/booster-pokemon-me06-regne-delta-visuel-produit_20261113102543.png",
@@ -630,7 +630,7 @@
    "total": 6.99,
    "type": "booster",
    "url": "https://chocobp.com/lzpbsu",
-   "vu": "2026-11-27"
+   "vu": "2026-12-31"
   },
   "coin-des-barons:132011": {
    "alertable": false,
@@ -8355,5 +8355,5 @@
    "vu": "2026-12-31"
   }
  },
- "sauvegarde": "2026-12-31T03:47:19.918634+00:00"
+ "sauvegarde": "2026-12-31T11:39:56.233550+00:00"
 }
