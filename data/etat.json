@@ -349,7 +349,7 @@
    "boutique_nom": "Amazon",
    "cle": "30-ans:coffret",
    "code": null,
-   "compare": 47.99,
+   "compare": 54.99,
    "dispo": "stock",
    "groupe": false,
    "id": "chocobonplan:315716",
@@ -359,13 +359,13 @@
    "port": 0.0,
    "port_inconnu": true,
    "priorite": "normale",
-   "prix": 47.99,
+   "prix": 54.99,
    "prix_min": 47.99,
    "seuil": 28.74,
    "suivi_id": "30-ans",
    "suivi_nom": "30ᵉ Anniversaire",
    "titre": "Collection Premium Pokémon 30th Celebration Métamorph",
-   "total": 47.99,
+   "total": 54.99,
    "type": "coffret",
    "url": "https://chocobp.com/bzaykt",
    "vu": "2026-12-31"
@@ -698,7 +698,7 @@
    "cle": "30-ans:etb",
    "code": null,
    "compare": 161.89,
-   "dispo": "stock",
+   "dispo": "retiree",
    "groupe": false,
    "id": "coin-des-barons:193900",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2026/08/30e-anniversaire-coffret-dresseur-delite-etb-pokemon-fr-6a4e85f39d043-1.webp",
@@ -810,7 +810,7 @@
    "cle": "30-ans:bundle",
    "code": null,
    "compare": 78.89,
-   "dispo": "stock",
+   "dispo": "retiree",
    "groupe": false,
    "id": "coin-des-barons:202612",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2026/09/Pokemon-–-Bundle-–-30e-Anniversaire-–-6-Boosters-–-en-francais.png",
@@ -896,7 +896,7 @@
    "cle": "regne-delta:etb",
    "code": "ME06",
    "compare": 106.89,
-   "dispo": "retiree",
+   "dispo": "stock",
    "groupe": false,
    "id": "coin-des-barons:202618",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2026/09/Pokemon-ETB-Regne-Delta-ME06-Coffret-Dresseur-dElite-en-francais.png",
@@ -914,7 +914,7 @@
    "total": 106.89,
    "type": "etb",
    "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/coffret-dresseur-delite/pokemon-etb-regne-delta-me06-coffret-dresseur-delite-en-francais/",
-   "vu": "2026-12-18"
+   "vu": "2026-12-31"
   },
   "coin-des-barons:202619": {
    "alertable": false,
@@ -925,7 +925,7 @@
    "code": "ME06",
    "compare": 256.89,
    "derniere_alerte": "2026-11-26T18:26:47.836243+00:00",
-   "dispo": "retiree",
+   "dispo": "stock",
    "groupe": false,
    "id": "coin-des-barons:202619",
    "image": "https://lecoindesbarons.com/wp-content/uploads/2026/10/Pokemon-Display-Regne-Delta-ME06-Boite-de-36-Boosters-en-francais.png",
@@ -944,7 +944,7 @@
    "total": 256.89,
    "type": "display",
    "url": "https://lecoindesbarons.com/tradingcard-game/cartes-pokemon/display-pokemon/pokemon-display-regne-delta-me06-boite-de-36-boosters-en-francais/",
-   "vu": "2026-12-30"
+   "vu": "2026-12-31"
   },
   "coin-des-barons:202620": {
    "alertable": false,
@@ -8355,5 +8355,5 @@
    "vu": "2026-12-31"
   }
  },
- "sauvegarde": "2026-12-31T11:39:56.233550+00:00"
+ "sauvegarde": "2026-12-31T19:00:52.699530+00:00"
 }
