@@ -612,7 +612,7 @@
    "cle": "regne-delta:booster",
    "code": "ME06",
    "compare": 6.99,
-   "dispo": "precommande",
+   "dispo": "stock",
    "groupe": false,
    "id": "chocobonplan:319144",
    "image": "https://cdn.chocobonplan.com/medias/133591/booster-pokemon-me06-regne-delta-visuel-produit_20261113102543.png",
@@ -8355,5 +8355,5 @@
    "vu": "2027-01-01"
   }
  },
- "sauvegarde": "2027-01-01T00:15:33.144853+00:00"
+ "sauvegarde": "2027-01-01T07:07:47.230698+00:00"
 }
